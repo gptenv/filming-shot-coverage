@@ -1,0 +1,48 @@
+{
+  "request": {
+    "shots": [
+      {
+        "id": "wide",
+        "scene": "S1",
+        "min_usable_takes": 1
+      },
+      {
+        "id": "insert",
+        "scene": "S1",
+        "min_usable_takes": 2
+      }
+    ],
+    "takes": [
+      {
+        "id": "A",
+        "shot": "wide",
+        "status": "usable"
+      },
+      {
+        "id": "B",
+        "shot": "insert",
+        "status": "review"
+      },
+      {
+        "id": "C",
+        "shot": "unknown",
+        "status": "usable"
+      }
+    ]
+  },
+  "result": {
+    "ready_scenes": [],
+    "missing": [
+      {
+        "shot": "insert",
+        "scene": "S1",
+        "usable": 0,
+        "shortfall": 2,
+        "reviewable": 1
+      }
+    ],
+    "unlisted_takes": [
+      "C"
+    ]
+  }
+}
